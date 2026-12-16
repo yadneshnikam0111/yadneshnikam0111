@@ -20,29 +20,14 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Engineering graduate (2026), currently building my skills in **Data Analytics and Data Science**. I enjoy exploring data, finding meaningful patterns, and presenting insights through clear visualizations and dashboards.
+I'm a **Computer Engineering graduate (2026)** building my career in **Data Analytics and Data Science**. I enjoy exploring data, identifying meaningful patterns, and communicating insights through clear visualizations and dashboards.
 
-I'm developing practical skills in Python, SQL, Excel, Power BI, and Tableau, while exploring Machine Learning, Artificial Intelligence, and Business Intelligence. I'm currently focused on learning, building hands-on projects, and growing into a data-driven professional.
+I'm developing practical skills in **Python, SQL, Excel, Power BI, and Tableau**, while exploring **Machine Learning, Artificial Intelligence, and Business Intelligence**. My current focus is on learning by doing, creating hands-on projects, and continuously strengthening my analytical and technical skills.
 
-```python
-yadnesh = {
-    "role": "Aspiring Data Analyst & Data Scientist",
-    "education": "Computer Engineering Graduate, 2026",
-    "location": "Maharashtra, India",
-    "skills": [
-        "Python", "SQL", "Excel",
-        "Power BI", "Tableau",
-        "Statistics", "Machine Learning"
-    ],
-    "interests": [
-        "Data Analytics",
-        "Data Visualization",
-        "Business Intelligence",
-        "Artificial Intelligence"
-    ],
-    "current_focus": "Building practical projects and strengthening technical skills"
-}
-```
+- 🎓 Computer Engineering Graduate — 2026
+- 📊 Interested in Data Analytics, Data Visualization & Business Intelligence
+- 🧠 Exploring Machine Learning, Artificial Intelligence & Data Science
+- 🚀 Focused on building practical projects and growing as a data professional
 
 ---
 
@@ -81,9 +66,9 @@ yadnesh = {
 
 ## 🚀 Projects
 
-I'm currently developing practical projects to strengthen my Data Analytics and Data Science skills. Project repositories will be added here as they become available.
+I'm currently developing practical projects to strengthen my Data Analytics and Data Science skills. I'll add project details and repository links here as they are ready.
 
-> 🔧 **Projects coming soon** — building, learning, and documenting my work.
+> 🔧 **Projects coming soon** — learning, building, and documenting my work.
 
 ---
 
@@ -128,7 +113,7 @@ I'm currently developing practical projects to strengthen my Data Analytics and 
 
 <div align="center">
 
-I'm currently building my skills and portfolio, and I'm open to connecting with professionals, learning from the data community, and exploring entry-level opportunities.
+I'm currently building my skills and portfolio. I'm happy to connect with professionals, learn from the data community, and explore entry-level opportunities.
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yadnesh-nikam-465a29423)
 [![Email](https://img.shields.io/badge/Send_an_Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yadneshnikam0111@gmail.com)
